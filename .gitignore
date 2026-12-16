@@ -38,3 +38,6 @@ coverage/
 venv/
 __pycache__/
 *.pyc
+
+# Playwright MCP screenshots and logs
+.playwright-mcp/
